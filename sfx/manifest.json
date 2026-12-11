@@ -1,0 +1,59 @@
+{
+  "roll": ["roll-dice-throw-1.mp3", "roll-dice-throw-2.mp3"],
+  "place": [
+    "place-chip-lay-1.mp3",
+    "place-impactWood_light_000.mp3",
+    "place-impactWood_light_002.mp3"
+  ],
+  "shield": ["shield-impactMetal_light_000.mp3", "shield-impactMetal_medium_001.mp3"],
+  "remove": ["remove-impactPlate_medium_000.mp3", "remove-impactPlate_light_002.mp3"],
+  "impact": [
+    "impact-impactPunch_heavy_000.mp3",
+    "impact-lowFrequency_explosion_000.mp3",
+    "impact-impactPunch_heavy_002.mp3"
+  ],
+  "slash": ["slash-knifeSlice.mp3", "slash-knifeSlice2.mp3"],
+  "arrow": ["arrow-impactWood_medium_000.mp3", "arrow-impactWood_medium_003.mp3"],
+  "daggers": ["daggers-drawKnife2.mp3", "daggers-drawKnife3.mp3"],
+  "arcane": ["arcane-spell_01.mp3", "arcane-teleport_spell.mp3"],
+  "ice": ["ice-ice.mp3", "ice-coldsnap.mp3"],
+  "fire": ["fire-thrusterFire_000.mp3", "fire-thrusterFire_002.mp3"],
+  "void": ["void-lowDown.mp3", "void-forceField_003.mp3"],
+  "hammer": ["hammer-impactPlate_heavy_000.mp3", "hammer-hammer_craft.mp3"],
+  "spear": ["spear-blade_01.mp3", "spear-blade_02.mp3", "spear-blade_03.mp3"],
+  "banner": ["banner-Upper01.mp3", "banner-wardrum_0.mp3", "banner-wardrum_4.mp3"],
+  "vortex": ["vortex-dice-shake-3.mp3", "vortex-dice-shake-1.mp3"],
+  "flip": ["flip-card-place-1.mp3", "flip-card-slide-1.mp3"],
+  "fate": ["fate-item_gem_04.mp3"],
+  "ward": ["ward-forceField_000.mp3", "ward-forceField_002.mp3"],
+  "pillar": ["pillar-Rise04.mp3", "pillar-Rise05.mp3"],
+  "bless": ["bless-Coin01.mp3", "bless-Rise06.mp3"],
+  "nudge": ["nudge-click_001.mp3", "nudge-select_001.mp3"],
+  "shadow": ["shadow-scratch_001.mp3"],
+  "win": ["win-Win_sound.mp3"],
+  "lose": ["lose-cozy_failure.mp3"],
+  "draw": ["draw-WinVibraphone.mp3"],
+  "breakSplit": ["breakSplit-item_wood_01.mp3", "breakSplit-stones_04.mp3"],
+  "arrowFly": ["arrowFly-swish_2.mp3", "arrowFly-swish_3.mp3"],
+  "breakCrumble": [
+    "breakCrumble-stones_01.mp3",
+    "breakCrumble-stones_02.mp3",
+    "breakCrumble-stones_04.mp3"
+  ],
+  "arcaneCharge": ["arcaneCharge-forceField_001.mp3", "arcaneCharge-magic_words.mp3"],
+  "iceFreeze": ["iceFreeze-freeze.mp3", "iceFreeze-coldsnap_start.mp3"],
+  "fireBurn": ["fireBurn-spell_fire_04.mp3", "fireBurn-spell_fire_06.mp3"],
+  "voidClose": ["voidClose-lowDown.mp3", "voidClose-portal.mp3", "voidClose-echo_drop.mp3"],
+  "obsidianLand": ["obsidianLand-item_gem_01.mp3", "obsidianLand-item_gem_03.mp3"],
+  "jadeLand": ["jadeLand-item_stone_03.mp3", "jadeLand-stones_04.mp3"],
+  "runeLand": [
+    "runeLand-item_coins_01.mp3",
+    "runeLand-item_coins_03.mp3",
+    "runeLand-handleCoins.mp3",
+    "runeLand-handleCoins2.mp3"
+  ],
+  "winPetals": ["winPetals-WinHarpsichord.mp3"],
+  "firework": ["firework-fw_03.mp3", "firework-fw_06.mp3"],
+  "winCrown": ["winCrown-heavy_fanfare.mp3"],
+  "crownLand": ["crownLand-completetask.mp3", "crownLand-complete_chime.mp3"]
+}
